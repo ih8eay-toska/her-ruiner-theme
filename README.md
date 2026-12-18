@@ -1,8 +1,10 @@
-# HER // RUINER SIGNAL
+﻿# HER // RUINER SIGNAL
 
 An unofficial [RUINER](https://store.steampowered.com/app/464060/RUINER/) theme for T3 Code, built around HER.
 
 Flat crimson bars, near-black HUD panels, thin red rules and big uppercase display type, with official HER art behind the chat. Colours are sampled from RUINER's own screens. SIGNAL adds a dithered sidebar, segmented meters, corner brackets and a red minimap.
+
+Captured from the T3 Code app:
 
 ![dark](preview/dark.png)
 ![light](preview/light.png)
